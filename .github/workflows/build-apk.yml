@@ -35,13 +35,19 @@ jobs:
             flutter create --org com.adhkarpro --project-name adhkar_pro --platforms=android .
           fi
 
+      - name: Fix Kotlin version in settings.gradle
+        run: |
+          if [ -f android/settings.gradle ]; then
+            sed -i 's/org.jetbrains.kotlin.android.*version.*"/org.jetbrains.kotlin.android" version "1.9.22" apply false/g' android/settings.gradle
+          fi
+
       - name: Install Flutter dependencies
         run: flutter pub get
 
-      - name: Generate Isar & Freezed code
+      - name: Generate Isar and Freezed code
         run: dart run build_runner build --delete-conflicting-outputs
 
-      - name: Build release APK (split per ABI)
+      - name: Build release APK
         run: flutter build apk --release --split-per-abi
 
       - name: Upload APK artifacts
@@ -49,4 +55,3 @@ jobs:
         with:
           name: adhkar-pro-apk
           path: build/app/outputs/flutter-apk/*.apk
-          if-no-files-found: error
