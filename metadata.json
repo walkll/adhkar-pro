@@ -1,0 +1,6 @@
+{
+  "name": "Adhkar Pro — أذكار المسلم",
+  "description": "تطبيق أذكار المسلم الأصيل من حصن المسلم بدون إنترنت، مع المسبحة الإلكترونية، سلاسل المواظبة، الإحصائيات، الإشعارات، ومشاركة البطاقات الدعوية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

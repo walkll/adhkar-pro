@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "morning",
+    "nameAr": "أذكار الصباح",
+    "iconName": "Icons.wb_sunny_outlined",
+    "colorValue": 4279193906,
+    "order": 1,
+    "isDaily": true
+  },
+  {
+    "slug": "evening",
+    "nameAr": "أذكار المساء",
+    "iconName": "Icons.nights_stay_outlined",
+    "colorValue": 4282722208,
+    "order": 2,
+    "isDaily": true
+  },
+  {
+    "slug": "sleep",
+    "nameAr": "أذكار النوم",
+    "iconName": "Icons.bedtime_outlined",
+    "colorValue": 4279592384,
+    "order": 3,
+    "isDaily": true
+  },
+  {
+    "slug": "wakeup",
+    "nameAr": "أذكار الاستيقاظ",
+    "iconName": "Icons.wb_twilight_outlined",
+    "colorValue": 4293880832,
+    "order": 4,
+    "isDaily": true
+  },
+  {
+    "slug": "after_prayer",
+    "nameAr": "أذكار بعد الصلاة",
+    "iconName": "Icons.mosque_outlined",
+    "colorValue": 4278223759,
+    "order": 5,
+    "isDaily": true
+  },
+  {
+    "slug": "before_prayer",
+    "nameAr": "أذكار قبل الصلاة",
+    "iconName": "Icons.access_time",
+    "colorValue": 4281236786,
+    "order": 6,
+    "isDaily": false
+  },
+  {
+    "slug": "travel",
+    "nameAr": "أذكار السفر",
+    "iconName": "Icons.directions_car_outlined",
+    "colorValue": 4278351805,
+    "order": 7,
+    "isDaily": false
+  },
+  {
+    "slug": "food",
+    "nameAr": "أذكار الطعام والشراب",
+    "iconName": "Icons.restaurant_outlined",
+    "colorValue": 4290721292,
+    "order": 8,
+    "isDaily": false
+  },
+  {
+    "slug": "sickness",
+    "nameAr": "أذكار المرض والشفاء",
+    "iconName": "Icons.healing_outlined",
+    "colorValue": 4289533015,
+    "order": 9,
+    "isDaily": false
+  },
+  {
+    "slug": "distress",
+    "nameAr": "أذكار الكرب والهم",
+    "iconName": "Icons.favorite_border",
+    "colorValue": 4285143962,
+    "order": 10,
+    "isDaily": false
+  },
+  {
+    "slug": "istighfar",
+    "nameAr": "الاستغفار",
+    "iconName": "Icons.auto_awesome_outlined",
+    "colorValue": 4291176488,
+    "order": 11,
+    "isDaily": false
+  },
+  {
+    "slug": "ruqyah",
+    "nameAr": "الرقية الشرعية",
+    "iconName": "Icons.shield_outlined",
+    "colorValue": 4281812815,
+    "order": 12,
+    "isDaily": false
+  },
+  {
+    "slug": "quranic_dua",
+    "nameAr": "أدعية من القرآن",
+    "iconName": "Icons.menu_book_outlined",
+    "colorValue": 4279925322,
+    "order": 13,
+    "isDaily": false
+  },
+  {
+    "slug": "sunnah_dua",
+    "nameAr": "أدعية من السنة",
+    "iconName": "Icons.volunteer_activism_outlined",
+    "colorValue": 4292128567,
+    "order": 14,
+    "isDaily": false
+  }
+]

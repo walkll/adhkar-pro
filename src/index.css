@@ -1,0 +1,239 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #FAF9F6;
+    --bg-surface: #FFFFFF;
+    --bg-surface-subtle: #F2F0EA;
+    --text-primary: #1A1A1A;
+    --text-secondary: #525654;
+    --text-muted: #707572;
+    --border-subtle: rgba(15, 81, 50, 0.12);
+    --border-hairline: rgba(26, 26, 26, 0.08);
+    --accent-emerald: #0F5132;
+    --accent-emerald-hover: #0B3F26;
+    --accent-emerald-soft: rgba(15, 81, 50, 0.09);
+    --accent-gold: #B8931F;
+    --accent-gold-bright: #D4AF37;
+    --accent-gold-soft: rgba(212, 175, 55, 0.14);
+    --font-display: 'Amiri', Georgia, serif;
+    --font-arabic-body: 'Noto Naskh Arabic', 'Amiri', serif;
+    --font-ui: 'Cairo', system-ui, -apple-system, sans-serif;
+    color-scheme: light;
+  }
+
+  html.dark {
+    --bg-canvas: #101513;
+    --bg-surface: #171E1B;
+    --bg-surface-subtle: #1F2824;
+    --text-primary: #F5F5F5;
+    --text-secondary: #B8C2BD;
+    --text-muted: #8A9690;
+    --border-subtle: rgba(212, 175, 55, 0.16);
+    --border-hairline: rgba(245, 245, 245, 0.08);
+    --accent-emerald: #1A7A4C;
+    --accent-emerald-hover: #22925C;
+    --accent-emerald-soft: rgba(26, 122, 76, 0.18);
+    --accent-gold: #D4AF37;
+    --accent-gold-bright: #E5C558;
+    --accent-gold-soft: rgba(212, 175, 55, 0.16);
+    color-scheme: dark;
+  }
+
+  html.dark.amoled {
+    --bg-canvas: #0B0B0B;
+    --bg-surface: #121212;
+    --bg-surface-subtle: #1A1A1A;
+    --text-primary: #F5F5F5;
+    --text-secondary: #C2C2C2;
+    --text-muted: #8E8E8E;
+    --border-subtle: rgba(212, 175, 55, 0.18);
+    --border-hairline: rgba(255, 255, 255, 0.09);
+    --accent-emerald: #1E8A56;
+    --accent-emerald-hover: #26A367;
+    --accent-emerald-soft: rgba(30, 138, 86, 0.2);
+    color-scheme: dark;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-ui);
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-arabic-body {
+  font-family: var(--font-arabic-body);
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-canvas {
+  background-color: var(--bg-canvas);
+}
+
+.bg-surface {
+  background-color: var(--bg-surface);
+}
+
+.bg-surface-subtle {
+  background-color: var(--bg-surface-subtle);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.border-hairline {
+  border-color: var(--border-hairline);
+}
+
+.border-subtle {
+  border-color: var(--border-subtle);
+}
+
+.text-emerald-brand {
+  color: var(--accent-emerald);
+}
+
+.bg-emerald-brand {
+  background-color: var(--accent-emerald);
+}
+
+.bg-emerald-soft {
+  background-color: var(--accent-emerald-soft);
+}
+
+.text-gold-brand {
+  color: var(--accent-gold);
+}
+
+.bg-gold-soft {
+  background-color: var(--accent-gold-soft);
+}
+
+/* Smooth subtle motion respecting reduced motion */
+@keyframes softEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scale(1.22);
+    opacity: 0;
+  }
+}
+
+@keyframes modalFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-soft-enter {
+  animation: softEnter 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-modal-fade {
+  animation: modalFade 180ms ease-out both;
+}
+
+.animate-modal-rise {
+  animation: modalRise 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-soft-enter,
+  .animate-pulse-ring,
+  .animate-modal-fade,
+  .animate-modal-rise {
+    animation: none !important;
+  }
+}
+
+/* Scrollbar polish */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.25);
+  border-radius: 9999px;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

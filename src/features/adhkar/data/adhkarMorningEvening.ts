@@ -1,0 +1,340 @@
+import type { Dhikr } from '../../../core/types';
+
+export const MORNING_EVENING_ADHKAR: Dhikr[] = [
+  // === أذكار الصباح (16) ===
+  {
+    id: 'm1',
+    categoryId: 'morning',
+    arabicText:
+      'اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلَا يَئُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ.',
+    transliteration: 'Allahu la ilaha illa Huwal-Hayyul-Qayyum...',
+    translation: 'Allah - there is no deity except Him, the Ever-Living, the Sustainer of all existence...',
+    virtue: 'مَن قالَها حينَ يصبحُ أجيرَ من الجنِّ حتّى يمسي.',
+    repetition: 1,
+    reference: 'سورة البقرة: 255 · أخرجه النسائي والحاكم',
+    audioUrl: null,
+  },
+  {
+    id: 'm2',
+    categoryId: 'morning',
+    arabicText:
+      'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ هُوَ اللَّهُ أَحَدٌ * اللَّهُ الصَّمَدُ * لَمْ يَلِدْ وَلَمْ يُولَدْ * وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ﴾.',
+    transliteration: 'Qul Huwa Allahu Ahad, Allahus-Samad...',
+    translation: 'Say, He is Allah, the One. Allah, the Eternal Refuge...',
+    virtue: 'تكفيه من كل شيء ثلاث مرات صباحاً ومساءً.',
+    repetition: 3,
+    reference: 'سورة الإخلاص · رواه أبو داود والترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'm3',
+    categoryId: 'morning',
+    arabicText:
+      'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ * مِنْ شَرِّ مَا خَلَقَ * وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ * وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ * وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾.',
+    transliteration: 'Qul a’udhu bi-rabbil-falaq...',
+    translation: 'Say, I seek refuge in the Lord of daybreak...',
+    repetition: 3,
+    reference: 'سورة الفلق · رواه أبو داود والترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'm4',
+    categoryId: 'morning',
+    arabicText:
+      'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ * مَلِكِ النَّاسِ * إِلَهِ النَّاسِ * مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ * الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ * مِنَ الْجِنَّةِ وَالنَّاسِ﴾.',
+    transliteration: 'Qul a’udhu bi-rabbin-nas...',
+    translation: 'Say, I seek refuge in the Lord of mankind...',
+    repetition: 3,
+    reference: 'سورة الناس · رواه أبو داود والترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'm5',
+    categoryId: 'morning',
+    arabicText:
+      'أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ.',
+    transliteration: 'Asbahna wa asbahal-mulku lillah, walhamdulillahi...',
+    translation: 'We have reached the morning and at this very time all sovereignty belongs to Allah...',
+    repetition: 1,
+    reference: 'رواه مسلم',
+    audioUrl: null,
+  },
+  {
+    id: 'm6',
+    categoryId: 'morning',
+    arabicText:
+      'اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ.',
+    transliteration: 'Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nushur.',
+    translation: 'O Allah, by You we enter the morning and by You we enter the evening; by You we live and by You we die, and to You is the resurrection.',
+    repetition: 1,
+    reference: 'رواه الترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'm7',
+    categoryId: 'morning',
+    arabicText:
+      'اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.',
+    transliteration: 'Allahumma Anta Rabbi la ilaha illa Anta...',
+    translation: 'O Allah, You are my Lord, none has the right to be worshipped except You...',
+    virtue: 'سيد الاستغفار: مَن قالها موقناً بها فمات من يومه دخل الجنة.',
+    repetition: 1,
+    reference: 'رواه البخاري',
+    audioUrl: null,
+  },
+  {
+    id: 'm8',
+    categoryId: 'morning',
+    arabicText:
+      'اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَهَ إِلَّا أَنْتَ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَهَ إِلَّا أَنْتَ.',
+    transliteration: 'Allahumma ‘afini fi badani, Allahumma ‘afini fi sam‘i, Allahumma ‘afini fi basari...',
+    translation: 'O Allah, grant me health in my body, my hearing, and my sight...',
+    repetition: 3,
+    reference: 'رواه أبو داود وأحمد',
+    audioUrl: null,
+  },
+  {
+    id: 'm9',
+    categoryId: 'morning',
+    arabicText:
+      'اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ وَمِنْ خَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي.',
+    transliteration: 'Allahumma inni as’alukal-‘afwa wal-‘afiyah fid-dunya wal-akhirah...',
+    translation: 'O Allah, I ask You for pardon and well-being in this life and the next...',
+    repetition: 1,
+    reference: 'رواه أبو داود وابن ماجه',
+    audioUrl: null,
+  },
+  {
+    id: 'm10',
+    categoryId: 'morning',
+    arabicText:
+      'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.',
+    transliteration: 'Bismillahil-ladhi la yadurru ma‘asmihi shay’un fil-ardi wa la fis-sama’i wa Huwas-Sami‘ul-‘Alim.',
+    translation: 'In the name of Allah, with whose name nothing can cause harm on earth or in the heavens...',
+    virtue: 'لم يضرّه من الله شيء.',
+    repetition: 3,
+    reference: 'رواه أبو داود والترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'm11',
+    categoryId: 'morning',
+    arabicText:
+      'رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا.',
+    transliteration: 'Raditu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin nabiyya.',
+    translation: 'I am pleased with Allah as my Lord, Islam as my religion, and Muhammad as my Prophet.',
+    virtue: 'كان حقاً على الله أن يرضيه يوم القيامة.',
+    repetition: 3,
+    reference: 'رواه أحمد وأبو داود',
+    audioUrl: null,
+  },
+  {
+    id: 'm12',
+    categoryId: 'morning',
+    arabicText:
+      'يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ.',
+    transliteration: 'Ya Hayyu ya Qayyumu bi-rahmatika astaghithu aslih li sha’ni kullahu...',
+    translation: 'O Ever-Living, O Sustainer, in Your mercy I seek relief; rectify all my affairs and do not leave me to myself even for a blink of an eye.',
+    repetition: 1,
+    reference: 'رواه الحاكم والنسائي',
+    audioUrl: null,
+  },
+  {
+    id: 'm13',
+    categoryId: 'morning',
+    arabicText:
+      'حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ.',
+    transliteration: 'Hasbiyallahu la ilaha illa Huwa ‘alayhi tawakkaltu wa Huwa Rabbul-‘Arshil-‘Azim.',
+    translation: 'Allah is sufficient for me; there is no deity except Him. Upon Him I rely, and He is the Lord of the Great Throne.',
+    repetition: 7,
+    reference: 'سورة التوبة: 129 · رواه أبو داود',
+    audioUrl: null,
+  },
+  {
+    id: 'm14',
+    categoryId: 'morning',
+    arabicText:
+      'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ.',
+    transliteration: 'Subhanallahi wa bihamdihi: ‘adada khalqihi, wa rida nafsihi, wa zinata ‘arshihi, wa midada kalimatihi.',
+    translation: 'Glory and praise be to Allah, as many times as His creation, His pleasure, the weight of His Throne, and the ink of His words.',
+    repetition: 3,
+    reference: 'رواه مسلم',
+    audioUrl: null,
+  },
+  {
+    id: 'm15',
+    categoryId: 'morning',
+    arabicText:
+      'لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.',
+    transliteration: 'La ilaha illallahu wahdahu la sharika lahu, lahul-mulku wa lahul-hamdu wa Huwa ‘ala kulli shay’in Qadir.',
+    translation: 'None has the right to be worshipped but Allah alone; to Him belongs dominion and praise, and He is over all things capable.',
+    repetition: 10,
+    reference: 'رواه البخاري ومسلم',
+    audioUrl: null,
+  },
+  {
+    id: 'm16',
+    categoryId: 'morning',
+    arabicText:
+      'اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا.',
+    transliteration: 'Allahumma inni as’aluka ‘ilman nafi‘an, wa rizqan tayyiban, wa ‘amalan mutaqabbalan.',
+    translation: 'O Allah, I ask You for beneficial knowledge, wholesome provision, and accepted deeds.',
+    repetition: 1,
+    reference: 'رواه ابن ماجه وأحمد',
+    audioUrl: null,
+  },
+
+  // === أذكار المساء (14) ===
+  {
+    id: 'e1',
+    categoryId: 'evening',
+    arabicText:
+      'اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلَا يَئُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ.',
+    transliteration: 'Allahu la ilaha illa Huwal-Hayyul-Qayyum...',
+    translation: 'Allah - there is no deity except Him, the Ever-Living, the Sustainer of all existence...',
+    virtue: 'مَن قالها حين يمسي أجير من الجن حتى يصبح.',
+    repetition: 1,
+    reference: 'سورة البقرة: 255 · أخرجه النسائي والحاكم',
+    audioUrl: null,
+  },
+  {
+    id: 'e2',
+    categoryId: 'evening',
+    arabicText:
+      'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ هُوَ اللَّهُ أَحَدٌ * اللَّهُ الصَّمَدُ * لَمْ يَلِدْ وَلَمْ يُولَدْ * وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ﴾.',
+    translation: 'Surah Al-Ikhlas.',
+    repetition: 3,
+    reference: 'سورة الإخلاص · رواه أبو داود والترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'e3',
+    categoryId: 'evening',
+    arabicText:
+      'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ * مِنْ شَرِّ مَا خَلَقَ * وَمِنْ شَرِّ غَاسِقٍ إِذَا وَقَبَ * وَمِنْ شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ * وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾.',
+    translation: 'Surah Al-Falaq.',
+    repetition: 3,
+    reference: 'سورة الفلق · رواه أبو داود والترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'e4',
+    categoryId: 'evening',
+    arabicText:
+      'بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ * مَلِكِ النَّاسِ * إِلَهِ النَّاسِ * مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِ * الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ * مِنَ الْجِنَّةِ وَالنَّاسِ﴾.',
+    translation: 'Surah An-Nas.',
+    repetition: 3,
+    reference: 'سورة الناس · رواه أبو داود والترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'e5',
+    categoryId: 'evening',
+    arabicText:
+      'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ.',
+    transliteration: 'Amsayna wa amsal-mulku lillah, walhamdulillahi...',
+    translation: 'We have reached the evening and at this very time all sovereignty belongs to Allah...',
+    repetition: 1,
+    reference: 'رواه مسلم',
+    audioUrl: null,
+  },
+  {
+    id: 'e6',
+    categoryId: 'evening',
+    arabicText:
+      'اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ.',
+    transliteration: 'Allahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu, wa ilaykal-masir.',
+    translation: 'O Allah, by You we enter the evening and by You we enter the morning; by You we live and by You we die, and to You is the final return.',
+    repetition: 1,
+    reference: 'رواه الترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'e7',
+    categoryId: 'evening',
+    arabicText:
+      'اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ.',
+    translation: 'Sayyid al-Istighfar (Master Supplication for Forgiveness).',
+    repetition: 1,
+    reference: 'رواه البخاري',
+    audioUrl: null,
+  },
+  {
+    id: 'e8',
+    categoryId: 'evening',
+    arabicText:
+      'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.',
+    transliteration: 'A‘udhu bikalimatillahit-tammati min sharri ma khalaq.',
+    translation: 'I seek refuge in the perfect words of Allah from the evil of what He has created.',
+    virtue: 'لم يضرّه شيء في تلك الليلة.',
+    repetition: 3,
+    reference: 'رواه مسلم',
+    audioUrl: null,
+  },
+  {
+    id: 'e9',
+    categoryId: 'evening',
+    arabicText:
+      'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.',
+    translation: 'In the name of Allah, with whose name nothing can cause harm...',
+    repetition: 3,
+    reference: 'رواه أبو داود والترمذي',
+    audioUrl: null,
+  },
+  {
+    id: 'e10',
+    categoryId: 'evening',
+    arabicText:
+      'رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا.',
+    translation: 'I am pleased with Allah as my Lord, Islam as my religion, and Muhammad as my Prophet.',
+    repetition: 3,
+    reference: 'رواه أحمد وأبو داود',
+    audioUrl: null,
+  },
+  {
+    id: 'e11',
+    categoryId: 'evening',
+    arabicText:
+      'اللَّهُمَّ مَا أَمْسَى بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ.',
+    transliteration: 'Allahumma ma amsa bi min ni‘matin aw bi-ahadin min khalqika fa-minka wahdaka la sharika laka...',
+    translation: 'O Allah, whatever blessing I or any of Your creation have received this evening is from You alone; to You belongs all praise and gratitude.',
+    repetition: 1,
+    reference: 'رواه أبو داود',
+    audioUrl: null,
+  },
+  {
+    id: 'e12',
+    categoryId: 'evening',
+    arabicText:
+      'أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ.',
+    transliteration: 'Amsayna ‘ala fitratil-Islam, wa ‘ala kalimatil-ikhlas...',
+    translation: 'We enter the evening upon the natural religion of Islam and the word of sincere devotion...',
+    repetition: 1,
+    reference: 'رواه أحمد والنسائي',
+    audioUrl: null,
+  },
+  {
+    id: 'e13',
+    categoryId: 'evening',
+    arabicText:
+      'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ.',
+    transliteration: 'Subhanallahi wa bihamdihi.',
+    translation: 'Glory be to Allah and praise Him.',
+    virtue: 'حُطّت خطاياه وإن كانت مثل زبد البحر.',
+    repetition: 100,
+    reference: 'رواه البخاري ومسلم',
+    audioUrl: null,
+  },
+  {
+    id: 'e14',
+    categoryId: 'evening',
+    arabicText:
+      'اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ.',
+    transliteration: 'Allahumma salli wa sallim ‘ala nabiyyina Muhammad.',
+    translation: 'O Allah, send peace and blessings upon our Prophet Muhammad.',
+    virtue: 'من صلى عليّ حين يصبح عشراً وحين يمسي عشراً أدركته شفاعتي يوم القيامة.',
+    repetition: 10,
+    reference: 'رواه الطبراني',
+    audioUrl: null,
+  },
+];
